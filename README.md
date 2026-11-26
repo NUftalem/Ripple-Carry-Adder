@@ -4,7 +4,6 @@ A **6-bit ripple carry adder** built from the gate level up, using **half adders
 
 > **Example:** 63 + 63 = 126 → display shows **`7E`**, carry-out LED on
 
-*ENGG 3050 Lab 1, University of Guelph*
 
 ---
 
